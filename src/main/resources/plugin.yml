@@ -1,0 +1,25 @@
+# file: noinspection SpellCheckingInspection
+
+name: FrontKit
+version: 1.0.0
+main: aboringsquare.frontkit.FrontKit
+authors:
+  - A-Boring-Square
+api-version: "1.21"
+
+commands:
+  frontkit:
+    description: FrontKit system management commands
+    usage: /frontkit <command>
+    aliases:
+      - fk
+    permission: frontkit.use
+
+permissions:
+  frontkit.use:
+    description: Allows using FrontKit features
+    default: true
+
+  frontkit.admin:
+    description: Allows managing FrontKit
+    default: op
